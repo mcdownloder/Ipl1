@@ -1,0 +1,8 @@
+src/
+components/
+videoplayer.jsx
+pages/
+login.jsx, profile.jsx,signup.jsx, watchlist.jsx
+styles/
+theme.css
+app.jsx/
